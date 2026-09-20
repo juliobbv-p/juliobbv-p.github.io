@@ -36,7 +36,9 @@
 <p>SVT-AV1-HDR contains all of the features from SVT-AV1-PSY, plus a few more:</p>
 <ul>
 <li><strong>PQ-optimized Variance Boost curve</strong>: A custom curve specifically designed for HDR video and images with a Perceptual Quantizer (PQ) transfer.</li>
-<li><strong>Tune 5 (Film Grain)</strong>: An <em>opinionated</em> tune optimized for film grain retention and temporal consistency. The recommended CRF range to use tune 5 is 20 to 40.</li>
+<li><strong>Tune 6 (Film Grain)</strong>: An <em>opinionated</em> tune optimized for film grain retention and temporal consistency. The recommended CRF range to use tune 6 is 20 to 40.</li>
+<li><strong>High Profile / 4:4:4</strong>: Allows encoding in High Profile, 4:4:4 (no chroma subsampling). Perfect for screen recordings and high-quality AVIFs.</li>
+<li><strong>QM-PSNR</strong>: Uses quantization matrices in the distortion computation for RD search, providing visual gains especially for images.</li>
 <li><strong>CDEF scaling</strong>: Controls how 'strongly' the CDEF (Constrained Directional Enhancement Filter) is applied to the output.</li>
 <li><strong>Noise</strong>: An alternative way to leverage AV1's Film Grain Synthesis, by generating noise of various sizes and strengths.</li>
 </ul>
